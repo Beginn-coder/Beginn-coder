@@ -76,7 +76,7 @@ The goal is to simulate security challenges across a fictional enterprise enviro
 
 *This project is under development. Planned capabilities are not presented as completed implementations.*
 
-
+## Intermediary Security Projects 
 ## 🧪 Additional Security Projects
 
 A collection of hands-on labs and learning implementations covering different areas of cybersecurity.
