@@ -193,4 +193,4 @@ A collection of hands-on labs and learning implementations covering different ar
 * **LinkedIn:** <a href="https://www.linkedin.com/in/nicholas-lynardakis-50b607177/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 * **Website:** [Nicholas Lynardakis](https://beginn-coder.github.io/)
 
-I'm interested in connecting with cybersecurity professionals, security engineers, and organizations working across security operations, cloud security, identity security, GRC, and AI security.
+I'm interested in connecting with cybersecurity professionals, security engineers, and organizations working across security operations, infrastructure and cloud security, offensive security, AI security, and governance, risk, and compliance.
