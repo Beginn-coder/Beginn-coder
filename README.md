@@ -172,22 +172,25 @@ A collection of hands-on labs and learning implementations covering different ar
 
 ## 📚 Currently Exploring
 
-- Microsoft Sentinel and advanced detection engineering.
+- Enterprise cybersecurity engineering and infrastructure design.
 
-- Cloud and hybrid identity security.
+- Proxmox-based virtualization and self-hosted cybersecurity ranges.
 
-- Endpoint detection and response (EDR).
+- Red team operations and adversary emulation.
 
-- AI-assisted security operations and agentic workflows.
+- Hybrid IT/OT security and vulnerability management.
 
-- AI application security and AI red-teaming.
+- Advanced detection engineering and incident response.
 
-- Enterprise GRC and third-party risk management.
+- AI application security and LLM red-teaming.
+
+- AI governance, risk management, and compliance automation.
 
 
 ## 🤝 Connect With Me
 
 * **GitHub:** [github.com/Beginn-coder](https://github.com/Beginn-coder)
 * **LinkedIn:** <a href="https://www.linkedin.com/in/nicholas-lynardakis-50b607177/"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+* **Website:** [Nicholas Lynardakis](https://beginn-coder.github.io/)
 
 I'm interested in connecting with cybersecurity professionals, security engineers, and organizations working across security operations, cloud security, identity security, GRC, and AI security.
