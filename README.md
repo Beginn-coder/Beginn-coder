@@ -11,53 +11,78 @@ I use hands-on labs and portfolio projects to explore how security controls work
 ## 🔐 Areas of Focus
 
 * **Security Operations & Detection Engineering** — SIEM, security monitoring, threat hunting, detection development, and incident response.
-* **Identity, Cloud & Infrastructure Security** — Active Directory, identity and access management, hybrid environments, endpoint security, and cloud security.
-* **AI-Assisted Security Engineering** — LLM-assisted security workflows, AI-driven analysis, security automation, and AI application security.
-* **Governance, Risk & Compliance** — NIST frameworks, third-party risk management, security assessments, and remediation planning.
+* **Infrastructure & Cloud Security** — Enterprise infrastructure, systems administration, virtualization, identity security, and hybrid cloud environments.
+* **Offensive & Defensive Security Engineering** — Red team operations, adversary simulation, vulnerability assessment, penetration testing, and security validation.
+* **AI-Assisted Security Engineering** — AI application security, LLM security testing, AI red teaming, secure AI agents, and security automation.
+* **Governance, Risk & Compliance** — Security assessments, risk management, control frameworks, AI governance, and compliance automation.
 
 ## 🚀 Featured Projects
 
-### 1. Northstar Enterprises — Enterprise Security Engineering Lab
+### 1. Northstar Pharmaceuticals — Hybrid IT/OT Cybersecurity Operations and Vulnerability Management Lab
 <sub>*Currently in development*</sub>
 
-A planned enterprise-inspired hybrid security environment designed to bring together security operations, identity security, cloud infrastructure, endpoint monitoring, application security, automation, and AI-assisted security workflows.
+An enterprise-inspired cybersecurity environment simulating a pharmaceutical manufacturing organization with interconnected IT and operational technology (OT) infrastructure.
 
-The goal is to simulate security challenges across a fictional enterprise environment and demonstrate how multiple security disciplines work together.
+The project focuses on securing hybrid enterprise environments, managing cyber risk across IT/OT assets, and developing integrated vulnerability management and security operations capabilities.
 
 **Planned areas:**
-* Enterprise cloud and hybrid infrastructure.
-* SIEM operations, detection engineering, and threat hunting.
-* Identity and access security, Active Directory, and Group Policy.
+* Hybrid IT/OT infrastructure and asset discovery.
+* Industrial network architecture and segmentation.
+* Enterprise vulnerability management and remediation.
 * Endpoint telemetry and investigation.
-* Application-layer security and insider-threat investigations.
-* Threat intelligence and deception technology.
+* Identity and access management.
+* SIEM operations, detection engineering, and threat hunting.
 * Security orchestration, automation, and incident response.
-* AI-assisted SOC operations and investigation.
-* AI red-teaming and regression-based security validation.
+* Incident response and security automation.
+* AI-assisted vulnerability analysis and SOC decision support.
 
-**Planned technologies:** Microsoft Sentinel, Microsoft Defender, Azure, Azure Arc, Active Directory, Sysmon, OWASP Juice Shop, AI agents, and PyRIT.
-
-*This project is under development. Planned capabilities are not presented as completed implementations.*
+**Planned technologies:** Microsoft Azure, Azure Arc, Microsoft Sentinel, Microsoft Defender, Active Directory, Entra ID, Linux, Windows Server, industrial control system technologies, and network security tooling.
 
 
-### 2. Enterprise GRC & Third-Party Risk Assessment
+### 2. Modular Cybersecurity Engineering Lab — Enterprise Red Team Operations and Security Engineering Environment
+<sub>*Planned — Dedicated Proxmox infrastructure*</sub>
 
-A simulated enterprise Governance, Risk, and Compliance assessment evaluating a fictional cloud-based EdTech vendor against security control requirements and a defined organizational risk baseline.
+A modular, self-hosted cybersecurity range designed to simulate enterprise infrastructure, conduct adversary emulation, and validate defensive security controls.
 
-The project demonstrates how to assess third-party security risks, document control gaps, prioritize findings, and develop remediation plans.
+The environment will be built on dedicated hardware running Proxmox VE, providing an extensible virtualization platform for deploying isolated enterprise networks, systems, and security tools.
 
-**Key areas:**
-* Third-party risk management (TPRM).
-* NIST SP 800-53 Rev. 5 control assessment.
-* NIST Risk Management Framework (RMF).
-* Risk identification and impact analysis.
-* Plan of Action and Milestones (POA&M).
-* Vendor security assessment and remediation tracking.
+**Planned capabilities:**
 
-**Frameworks:** NIST SP 800-53 Rev. 5, NIST SP 800-37 Rev. 2, and NIST SP 800-30 Rev. 1.  
-**Deliverables:** Vendor Security Assessment Report and POA&M tracking spreadsheet.
+* Virtualization, networking, and infrastructure engineering.
+* Windows and Linux systems administration.
+* Active Directory and enterprise identity security.
+* Reconnaissance, enumeration, and penetration testing.
+* Active Directory and network-based attack simulation.
+* Web application security testing.
+* Vulnerability assessment and remediation validation.
+* Network security monitoring and threat detection.
+* Digital forensics and incident response.
+* Hybrid cloud infrastructure and security integration.
 
-[View the GRC & Third-Party Risk Assessment repository](https://github.com/Beginn-coder/Enterprise-GRC-Third-Party-Risk-Assessment-NIST-SP-800-53-RMF-)
+**Planned technologies:** Proxmox VE, Windows Server, Windows 11, Linux, pfSense, Kali Linux, BloodHound, Nmap, Metasploit, Security Onion, Suricata, Velociraptor, DFIR-IRIS, and Microsoft Azure.
+
+### 3. AI Security & GRC Engineering Lab
+<sub>Status: Planned</sub>
+
+An integrated AI security and governance platform combining AI application security, adversarial testing, security engineering, and enterprise governance, risk, and compliance automation.
+
+The project explores how organizations can identify AI-specific security risks, implement protective controls, evaluate AI systems, and translate technical findings into measurable governance and compliance outcomes.
+
+
+**Planned capabilities:**
+* LLM security assessments and automated AI red teaming.
+* Prompt injection, jailbreak, and adversarial testing.
+* Secure RAG applications and AI agent architectures.
+* AI threat modeling and security control implementation.
+* NIST AI Risk Management Framework assessments.
+* EU AI Act risk classification and compliance assessments.
+* ISO 27001 control mapping and Statement of Applicability.
+* PCI DSS security assessments.
+* Automated GRC workflows and evidence collection.
+* AI-assisted risk analysis, reporting, and compliance automation.
+
+**Planned technologies and frameworks:** Python, Ollama, Microsoft PyRIT, Garak, Promptfoo, LangChain, NIST AI RMF, NIST Cybersecurity Framework, ISO 27001, EU AI Act, and PCI DSS.
+
 
 ---
 
