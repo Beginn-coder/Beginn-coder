@@ -17,21 +17,28 @@ I use hands-on labs and portfolio projects to explore how security controls work
 
 ## 🚀 Featured Projects
 
-### 1. AI-Assisted Detection Engineering & Incident Response Platform
+### 1. Northstar Enterprises — Enterprise Security Engineering Lab
+<sub>*Currently in development*</sub>
 
-An AI-assisted security operations project exploring how large language models and automation can support detection engineering, alert analysis, and incident response workflows.
+A planned enterprise-inspired hybrid security environment designed to bring together security operations, identity security, cloud infrastructure, endpoint monitoring, application security, automation, and AI-assisted security workflows.
 
-**Key areas:**
-* Security event monitoring and detection engineering.
-* Automated security testing and detection validation.
-* AI-assisted alert triage and investigation.
-* Security workflow orchestration and incident response.
-* Human-in-the-loop decision-making for security actions.
+The goal is to simulate security challenges across a fictional enterprise environment and demonstrate how multiple security disciplines work together.
 
-**Technologies:** SIEM, Sysmon, Sigma, Atomic Red Team, GitHub Actions, Tines, Jira, and LLM-based security workflows.
+**Planned areas:**
+* Enterprise cloud and hybrid infrastructure.
+* SIEM operations, detection engineering, and threat hunting.
+* Identity and access security, Active Directory, and Group Policy.
+* Endpoint telemetry and investigation.
+* Application-layer security and insider-threat investigations.
+* Threat intelligence and deception technology.
+* Security orchestration, automation, and incident response.
+* AI-assisted SOC operations and investigation.
+* AI red-teaming and regression-based security validation.
 
-[View the AI-Assisted Detection Engineering & Incident Response repository](https://github.com/Beginn-coder/AI-assisted-Detection-Engineering-Incident-Response)
----
+**Planned technologies:** Microsoft Sentinel, Microsoft Defender, Azure, Azure Arc, Active Directory, Sysmon, OWASP Juice Shop, AI agents, and PyRIT.
+
+*This project is under development. Planned capabilities are not presented as completed implementations.*
+
 
 ### 2. Enterprise GRC & Third-Party Risk Assessment
 
@@ -54,30 +61,8 @@ The project demonstrates how to assess third-party security risks, document cont
 
 ---
 
-### 3. Northstar Enterprises — Enterprise Security Engineering Lab
-<sub>*Currently in development*</sub>
 
-A planned enterprise-inspired hybrid security environment designed to bring together security operations, identity security, cloud infrastructure, endpoint monitoring, application security, automation, and AI-assisted security workflows.
-
-The goal is to simulate security challenges across a fictional enterprise environment and demonstrate how multiple security disciplines work together.
-
-**Planned areas:**
-* Enterprise cloud and hybrid infrastructure.
-* SIEM operations, detection engineering, and threat hunting.
-* Identity and access security, Active Directory, and Group Policy.
-* Endpoint telemetry and investigation.
-* Application-layer security and insider-threat investigations.
-* Threat intelligence and deception technology.
-* Security orchestration, automation, and incident response.
-* AI-assisted SOC operations and investigation.
-* AI red-teaming and regression-based security validation.
-
-**Planned technologies:** Microsoft Sentinel, Microsoft Defender, Azure, Azure Arc, Active Directory, Sysmon, OWASP Juice Shop, AI agents, and PyRIT.
-
-*This project is under development. Planned capabilities are not presented as completed implementations.*
-
-## Intermediary Security Projects 
-## 🧪 Additional Security Projects
+## 🔬 Security Labs & Research Projects
 
 A collection of hands-on labs and learning implementations covering different areas of cybersecurity.
 
@@ -89,6 +74,8 @@ A collection of hands-on labs and learning implementations covering different ar
 | **T-Pot Honeypot Lab** | Threat intelligence, honeypot deployment, and analysis of suspicious network activity. |
 | **Active Directory Lab** | Tutorial-inspired lab exploring Windows domain services, authentication, and security monitoring. |
 | **SOAR-EDR Lab** | Tutorial-inspired exploration of EDR telemetry and SOAR integrations. |
+| **AI-Assisted Detection Engineering & Incident Response Platform** | An AI-assisted security operations project exploring how large language models and automation can support detection engineering, alert analysis, and incident response workflows |
+| **Hybrid Network Security and Detection Lab** | A segmented hybrid security lab simulating external Kali Linux attacks against a vulnerable web app (DVWA) protected by a SafeLine WAF and pfSense firewall. Integrated Wazuh as a cloud-hosted SIEM to centralize log collection, write custom detection rules, and correlate cross-layer attack activity into actionable alerts |
 
 [Explore all my cybersecurity projects and repositories](https://github.com/Beginn-coder?tab=repositories)
 
